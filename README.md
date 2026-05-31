@@ -2,6 +2,8 @@
 
 **CVPR MSLR 2026 Challenge -- Track 2 (Radar-Only)**
 
+[Paper Link](https://openaccess.thecvf.com/content/CVPR2026W/MSLR/papers/Maitra_MSBAD_at_SignEval_2026_Multi-Scale_Born-Again_Distillation_Ensemble_for_Radar-Based_CVPRW_2026_paper.pdf)
+
 Final test accuracy: **89.91%**
 
 ## Overview
