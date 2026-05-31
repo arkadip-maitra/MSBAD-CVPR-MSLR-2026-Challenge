@@ -127,11 +127,13 @@ All four submission CSVs are included in this repository.
 ## Citation
 
 ```bibtex
-@inproceedings{maitra2026msbad,
-  title     = {{MSBAD} at {SignEval} 2026: Multi-Scale Born-Again Distillation Ensemble for Radar-Based Sign Language Recognition},
-  author    = {Maitra, Arkadip and Patra, Suvajit and Samanta, Soumitra},
-  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)},
-  year      = {2026}
+@InProceedings{Maitra_2026_CVPR,
+    author    = {Maitra, Arkadip and Patra, Suvajit and Samanta, Soumitra},
+    title     = {MSBAD at SignEval 2026: Multi-Scale Born-Again Distillation Ensemble for Radar-Based Sign Language Recognition},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+    month     = {June},
+    year      = {2026},
+    pages     = {10546-10555}
 }
 ```
 
